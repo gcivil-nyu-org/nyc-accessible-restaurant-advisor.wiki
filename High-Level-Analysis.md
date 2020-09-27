@@ -7,3 +7,8 @@ In our program, users are people with disabilities who want to check the restaur
 Restaurants are able to provide their customers with detailed information about accessibility accommodations by simply signing up in our platform.
 ## Administrator
 # Epics
+## Register - User
+## Edit Personal Information - User
+## Find Restaurant - User
+## Evaluate Restaurant - User
+## Browse Restaurant - User
