@@ -15,15 +15,16 @@ Restaurants can claim the restaurant page on our platform. By simply signing up 
 - As a user, I want to be able to create, edit, and update my account profile.
 
 - Add restaurants
-## Search for Restaurants - User
-- As a user, I want to be able to search for restaurants quickly and easily by providing its name or other criteria.
 
-## Evaluate Restaurant - User
+## Search and Browse Restaurants' info - User
+Users can find restaurants by using filters. For example, they can find nearby restaurants with accessible facilities. Users can browse detailed restaurant information. It displays some basic information including restaurant name, location, business hour, phone number, and so on. It also provides other users’ feedback.
+- As a user, I want to be able to search for restaurants quickly and easily by providing its name or other criteria.
+- As a user, I want to browse restaurant profiles.
+
+## Rate and Review after dining - User
+Users can evaluate the restaurants. They can review and rate the service, especially check the checkbox of accessible facilities.
 - As a user, I want to evaluate restaurants by reviewing and rating various subjective aspects of the dining experience.
 - As a user, I want to assess restaurants' accessibility by reviewing and rating the accessibility checklist. 
-
-## Browse Restaurant - User
-- As a user, I want to browse restaurant profiles by clicking on the button. It displays some basic information including restaurant name, location, business hour, phone number, and so on. It also provides other users’ feedback.
 
 ## Manage Restaurant Page - Restaurant
 By claiming the restaurant page, the restaurant will be able to edit the description, upload photos, add the checklists of accessible facilities, and update important information such as business hours and phone numbers.
