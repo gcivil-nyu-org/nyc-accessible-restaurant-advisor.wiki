@@ -7,17 +7,25 @@ In our program, users are people with disabilities who want to check the restaur
 Restaurants can claim the restaurant page on our platform. By simply signing up a business account, restaurants are able to provide users with detailed information including description, location, photos, and accessibility accommodations for people on wheelchairs.
 ## Administrator
 # Epics
-## Account Management - User & Restaurant
-Users and restaurants can register on our website by providing a username and password. They can reset their accounts if they forget the password. They can log in to our website with the created accounts. They can also edit profile.
-## Find Restaurant - User
-Users can find restaurants by using filters. For example, they can find nearby restaurants with accessible facilities.
+## Account Registration & Management - User & Restaurant
+- As a user, I want to be able to create an account by providing username, password, and email.
+- As a user, I want to be able to log into my account using my username and password.
+- As a user, I want to be able to reset my account if I forget my password or username.
+- As a user, I want to add an extra layer of security by adding security questions to the log-in process.
+- As a user, I want to be able to create, edit, and update my account profile.
+
+- Add restaurants
+## Search for Restaurants - User
+- As a user, I want to be able to search for restaurants quickly and easily by providing its name or other criteria.
+
 ## Evaluate Restaurant - User
-Users can evaluate the restaurants. They can review and rate the service, especially check the checkbox of accessible facilities.
+- As a user, I want to evaluate restaurants by reviewing and rating various subjective aspects of the dining experience.
+- As a user, I want to assess restaurants' accessibility by reviewing and rating the accessibility checklist. 
+
 ## Browse Restaurant - User
-Users can browse detailed restaurant information by clicking on the button. It displays some basic information including restaurant name, location, business hour, phone number, and so on. It also provides other users’ feedback.
+- As a user, I want to browse restaurant profiles by clicking on the button. It displays some basic information including restaurant name, location, business hour, phone number, and so on. It also provides other users’ feedback.
+
 ## Manage Restaurant Page - Restaurant
 By claiming the restaurant page, the restaurant will be able to edit the description, upload photos, add the checklists of accessible facilities, and update important information such as business hours and phone numbers.
 ## Connect with customers - Restaurant
 A business account allows the restaurant to connect with customers, including those who have written reviews for the restaurant. They can know user ratings, track user suggestions, and respond to reviews with public comments for all customers to see.
-
-
