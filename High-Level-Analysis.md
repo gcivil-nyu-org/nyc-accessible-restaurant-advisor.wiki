@@ -34,6 +34,6 @@ By claiming the restaurant page, the restaurant will be able to edit the descrip
 A business account allows the restaurant to connect with customers, including those who have written reviews for the restaurant. They can know user ratings, track user suggestions, and respond to reviews with public comments for all customers to see.
 
 ## User Authentication - Administrator
-As part of their profile, users have the option to verify their physical disability by providing supporting documentation. 
+As part of their profile, users have the option to verify their physical disability by providing supporting documentation, which is then reviewed by the administrator. 
 - As an administrator, I want to verify the user's disabled status by reviewing letters from healthcare providers (such as a physician, physician's assistant, another licensed medical professional, or licensed rehabilitation professional) stating that the user has a physical disability.
 - As an administrator, I want to verify the user's disabled status by reviewing disability benefits (such as Social Security Disability Insurance) submitted by the user.
