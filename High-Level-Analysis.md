@@ -8,6 +8,7 @@ Restaurants can claim the restaurant page on our platform. By simply signing up 
 ## Administrator
 # Epics
 ## Account Registration & Management - User & Restaurant
+Users and restaurants can register on our website by providing a username and password. They can reset their accounts if they forget the password. They can log in to our website with the created accounts. They can also edit profile.
 - As a user, I want to be able to create an account by providing username, password, and email.
 - As a user, I want to be able to log into my account using my username and password.
 - As a user, I want to be able to reset my account if I forget my password or username.
