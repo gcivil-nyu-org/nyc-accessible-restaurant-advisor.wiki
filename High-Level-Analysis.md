@@ -6,6 +6,14 @@ In our program, users are people with disabilities who want to check the restaur
 ## Restaurant
 Restaurants can claim the restaurant page on our platform. By simply signing up a business account, restaurants are able to provide users with detailed information including description, location, photos, and accessibility accommodations for people on wheelchairs.
 ## Administrator
+The administrator has to verify the users disability status by reviewing letters from healthcare providers or by reviewing disability benefits such as Social Security Disability Insurance submitted by the user.
+ 
+Moreover, the administrator needs to continuously moderate posts.
+For example, the administrator can decide whether visitors have the ability to post on your Page. If the administrator allow visitors to publish on your Page, their posts can appear in the Visitor Posts section on the right side of your Page. If you allow photo and video posts, posts by others can also appear in the Photos and Videos sections of your Page. As a Page admin, one can control what comments are seen by other visitors to your Page. Two options for moderating comments on your Page are hiding a comment from a post, or deleting a comment from a post.
+Many businesses have a Reviews tab on their Page which features ratings and reviews from customers. This section provides helpful information to people visiting your Page and considering whether to transact with your business. Depending on the privacy setting of the review, you can engage with your customers by publicly or privately commenting on reviews. The admin can delete comments that don't focus on the product or service offered by your business.
+You can reply to comments on your Page's posts publicly or in a private message. When you reply with a private message, anyone can see that your page has responded privately below the comment. Private responses are helpful when addressing matters that are more personal in nature or specific to the individual. For other conversations, public responses can be beneficial as this information may be applicable to the larger group and show that you are responsive.
+If someone is continually publishing spam to your Page by leaving abusive comments and/or posts, the admin can use one of the several ways to prevent them from seeing or engaging with your Page entirely.
+Also the admin can pin certain posts that answer specific questions or comments around a specific topic.
 # Epics
 ## Account Registration & Management - User & Restaurant
 Users and restaurants can register on our website by providing a username and password. They can reset their accounts if they forget the password. They can log in to our website with the accounts they created. They can also edit their profile and add extra security.
