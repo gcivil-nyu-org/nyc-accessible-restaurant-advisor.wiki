@@ -49,3 +49,9 @@ A business account allows the restaurant to connect with customers, including th
 As part of their profile, users have the option to verify their physical disability by providing supporting documentation, which is then reviewed by the administrator. 
 - As an administrator, I want to verify the user's disabled status by reviewing letters from healthcare providers (such as a physician, physician's assistant, another licensed medical professional, or licensed rehabilitation professional) stating that the user has a physical disability.
 - As an administrator, I want to verify the user's disabled status by reviewing disability benefits (such as Social Security Disability Insurance) submitted by the user.
+
+## Moderate posts - Administrator
+- As an admin, I should be able to pin certain posts that answer specific questions or comments around a specific topic.
+- As an admin, if someone is continually publishing spam to any page by leaving abusive comments and/or posts, the admin can use one of the several ways to prevent them from seeing or engaging with the page entirely.
+- As an admin, I should be able to decide whether visitors have the ability to post on to a specific page.
+
