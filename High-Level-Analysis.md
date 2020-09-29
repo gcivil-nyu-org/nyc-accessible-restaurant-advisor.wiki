@@ -28,7 +28,14 @@ Users and restaurants can register on our website by providing a username and pa
 - As a user, I want to be able to create, edit, and update my account profile.
 - As a user, I want to submit supporting documentation to verify my physical disability so that my reviews have credibility and trust within the disabled community.
 
-- Add restaurants
+By claiming the restaurant page, the restaurant will be able to edit the description, upload photos, add the checklists of accessible facilities, and update important information such as business hours and phone numbers.
+- As a restaurant, I should be able to sign up a business account by providing a business email, restaurant name and password.
+- As a restaurant, I should be able to log into my account using the restaurant name and password.
+- As a restaurant, I should be able to reset my account via email if I forget the password.
+- As a restaurant, I want to add an extra layer of security by adding security questions to the log-in process.
+- As a restaurant, I want to customize restaurant page, including edit description and upload photos.
+- As a restaurant, I want to update the restaurant profile such as the restaurant name, location, business hours, and phone numbers.
+- As a restaurant, I want to add the accessibility checklists.
 
 ## Search and Browse Restaurants' info - User
 Users can find restaurants by using filters. For example, they can find nearby restaurants with accessible facilities. Users can browse detailed restaurant information. It displays some basic information including restaurant name, location, business hour, phone number, and so on. It also provides other users’ feedback.
@@ -40,10 +47,9 @@ Users can evaluate the restaurants. They can review and rate the service, especi
 - As a user, I want to evaluate restaurants by reviewing and rating various subjective aspects of the dining experience.
 - As a user, I want to assess restaurants' accessibility by reviewing and rating the accessibility checklist. 
 
-## Manage Restaurant Page - Restaurant
-By claiming the restaurant page, the restaurant will be able to edit the description, upload photos, add the checklists of accessible facilities, and update important information such as business hours and phone numbers.
-## Connect with customers - Restaurant
+## Response to User Reviews - Restaurant
 A business account allows the restaurant to connect with customers, including those who have written reviews for the restaurant. They can know user ratings, track user suggestions, and respond to reviews with public comments for all customers to see.
+- As a restaurant, I want to connect with customers by responding to user reviews and evaluation with public comments.
 
 ## User Authentication - Administrator
 As part of their profile, users have the option to verify their physical disability by providing supporting documentation, which is then reviewed by the administrator. 
