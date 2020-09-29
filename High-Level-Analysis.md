@@ -4,7 +4,7 @@
 ## User
 In our program, users are people with disabilities who want to check the restaurants' information about accessible facilities. Users can register on our platform, manage their personal information. Besides, users can view those restaurants by their preferred filters and detailed information including location, accessibility, previous review, etc. Users can also rate, leave a review, and upload photos after dining.
 ## Restaurant
-Restaurants can claim the restaurant page on our platform. By simply signing up a business account, restaurants are able to provide users with detailed information including description, location, photos, and accessibility accommodations for people on wheelchairs.
+Restaurants can claim the restaurant page on our platform. By simply signing up a business account, restaurants are able to provide users with detailed information including description, location, photos, and accessibility accommodations for people on wheelchairs. Our program also provides restaurants the opportunity to connect with customers. They are able to see user ratings, track the evaluation and suggestion, and even write public comments to respond to customers who have posted reviews for the restaurant.
 ## Administrator
 The administrator has to verify the users disability status by reviewing letters from healthcare providers or by reviewing disability benefits such as Social Security Disability Insurance submitted by the user.
  
@@ -49,6 +49,7 @@ Users can evaluate the restaurants. They can review and rate the service, especi
 
 ## Response to User Reviews - Restaurant
 A business account allows the restaurant to connect with customers, including those who have written reviews for the restaurant. They can know user ratings, track user suggestions, and respond to reviews with public comments for all customers to see.
+- As a restaurant, I want to know customer ratings and evaluation, see user suggestions.
 - As a restaurant, I want to connect with customers by responding to user reviews and evaluation with public comments.
 
 ## User Authentication - Administrator
