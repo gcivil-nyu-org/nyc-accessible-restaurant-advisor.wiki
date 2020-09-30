@@ -9,11 +9,13 @@ Restaurants can claim the restaurant page on our platform. By simply signing up 
 The administrator has to verify the users disability status by reviewing letters from healthcare providers or by reviewing disability benefits such as Social Security Disability Insurance submitted by the user.
  
 Moreover, the administrator needs to continuously moderate posts.
-For example, the administrator can decide whether visitors have the ability to post on your Page. If the administrator allow visitors to publish on your Page, their posts can appear in the Visitor Posts section on the right side of your Page. If you allow photo and video posts, posts by others can also appear in the Photos and Videos sections of your Page. As a Page admin, one can control what comments are seen by other visitors to your Page. Two options for moderating comments on your Page are hiding a comment from a post, or deleting a comment from a post.
+For example, the administrator can decide whether visitors have the ability to post on your Page. If the administrator allow visitors to publish on your Page, their posts can appear in the Visitor Posts section of the Page. If the restaurant allows photo and video posts by visitors, then posts by others can also appear in the Photos and Videos sections of the Page. As a Page admin, one can control what comments are seen by other visitors to your Page. Two options for moderating comments on your Page are hiding a comment from a post, or deleting a comment from a post.
 
-Many businesses have a Reviews tab on their Page which features ratings and reviews from customers. This section provides helpful information to people visiting your Page and considering whether to transact with your business. Depending on the privacy setting of the review, you can engage with your customers by publicly or privately commenting on reviews. The admin can delete comments that don't focus on the product or service offered by your business.
+Many businesses have a Reviews tab on their Page which features ratings and reviews from customers. This section provides helpful information to people visiting your Page and considering whether to transact with the restaurant. Depending on the privacy setting of the review, restaurants can engage with their customers by publicly or privately commenting on reviews. The admin can delete comments that don't focus on the product or service offered by your business.
 
-You can reply to comments on your Page's posts publicly or in a private message. When you reply with a private message, anyone can see that your page has responded privately below the comment. Private responses are helpful when addressing matters that are more personal in nature or specific to the individual. For other conversations, public responses can be beneficial as this information may be applicable to the larger group and show that you are responsive.
+Restaurants can reply to comments on their Page's posts publicly or in a private message. When you reply with a private message, anyone can see that your page has responded privately below the comment. Private responses are helpful when addressing matters that are more personal in nature or specific to the individual. For other conversations, public responses can be beneficial as this information may be applicable to the larger group and show that you are responsive.
+
+Also, users can report certain messages, posts or images that they encounter and find inappropriate. The administrator has to review these reported messages and take appropriate action.
 
 If someone is continually publishing spam to your Page by leaving abusive comments and/or posts, the admin can use one of the several ways to prevent them from seeing or engaging with your Page entirely.
 
@@ -56,6 +58,10 @@ A business account allows the restaurant to connect with customers, including th
 As part of their profile, users have the option to verify their physical disability by providing supporting documentation, which is then reviewed by the administrator. 
 - As an administrator, I want to verify the user's disabled status by reviewing letters from healthcare providers (such as a physician, physician's assistant, another licensed medical professional, or licensed rehabilitation professional) stating that the user has a physical disability.
 - As an administrator, I want to verify the user's disabled status by reviewing disability benefits (such as Social Security Disability Insurance) submitted by the user.
+
+## User Management - Administrator
+- As an admin, I should be updated with comments, posts or images that the users have reported.
+- As an admin, I should be able to take appropriate action on the reported comments, posts or images.
 
 ## Moderate posts - Administrator
 - As an admin, I should be able to pin certain posts that answer specific questions or comments around a specific topic.
