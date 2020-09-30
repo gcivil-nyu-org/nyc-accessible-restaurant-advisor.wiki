@@ -29,9 +29,9 @@ Users and restaurants can register on our website by providing a username and pa
 - As a user, I want to submit supporting documentation to verify my physical disability so that my reviews have credibility and trust within the disabled community.
 
 By claiming the restaurant page, the restaurant will be able to edit the description, upload photos, add the checklists of accessible facilities, and update important information such as business hours and phone numbers.
-- As a restaurant, I should be able to sign up a business account by providing a business email, restaurant name and password.
-- As a restaurant, I should be able to log into my account using the restaurant name and password.
-- As a restaurant, I should be able to reset my account via email if I forget the password.
+- As a restaurant, I want to sign up a business account by providing a business email, restaurant name and password.
+- As a restaurant, I want to log into my account using the restaurant name and password.
+- As a restaurant, I want to reset my account via email if I forget the password.
 - As a restaurant, I want to add an extra layer of security by adding security questions to the log-in process.
 - As a restaurant, I want to customize restaurant page, including edit description and upload photos.
 - As a restaurant, I want to update the restaurant profile such as the restaurant name, location, business hours, and phone numbers.
