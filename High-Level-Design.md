@@ -1,1 +1,4 @@
 This is the High Level Design, where UML diagrams live.
+
+## User Registration
+![](https://github.com/gcivil-nyu-org/nyc-accessible-restaurant-advisor/blob/develop/images/Sequence%20diagram%20for%20Registration.jpeg)
