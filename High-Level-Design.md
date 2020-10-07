@@ -4,7 +4,7 @@ This is the High Level Design, where UML diagrams live.
 ![](https://github.com/gcivil-nyu-org/nyc-accessible-restaurant-advisor/blob/develop/images/Sequence%20diagram%20for%20Registration.jpeg)
 
 ## User Login
-![](https://github.com/gcivil-nyu-org/nyc-accessible-restaurant-advisor/blob/develop/images/Sequence%20Diagram%20for%20Login_1.2.jpeg)
+![](https://github.com/gcivil-nyu-org/nyc-accessible-restaurant-advisor/blob/develop/images/Sequence%20Diagram%20for%20Login_v1.2.jpeg)
 
 ## User Profile
 ![](https://github.com/gcivil-nyu-org/nyc-accessible-restaurant-advisor/blob/develop/images/UserProfile-1.jpeg)
