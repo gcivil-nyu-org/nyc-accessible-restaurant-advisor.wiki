@@ -13,4 +13,4 @@ This is the High Level Design, where UML diagrams live.
 ![](https://github.com/gcivil-nyu-org/nyc-accessible-restaurant-advisor/blob/develop/images/Sequence%20diagram%20for%20Search%20%26%20Browse.jpeg)
 
 ## Rate and Review
-![](https://github.com/gcivil-nyu-org/nyc-accessible-restaurant-advisor/blob/develop/images/Sequence%20diagram%20for%20Rate%20%26%20Review.jpeg)
+![](https://github.com/gcivil-nyu-org/nyc-accessible-restaurant-advisor/blob/develop/images/Restaurant%20Review%20and%20Response.png)
