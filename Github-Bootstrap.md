@@ -6,7 +6,7 @@ The develop and main branch must only be edited through pull request instead of 
 # How to make a pull request
 1. Make a new branch or Switch to existing branch
 
-   If the branch you want to work on has already exists, you can simply switch to that branch:
+   If the branch you want to work on has already exists, you can simply switch to that branch: (do this before actually editting codes!!!)
    ```
    git checkout <branch-name>
    ```
