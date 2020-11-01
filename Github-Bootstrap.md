@@ -1,7 +1,9 @@
 # How to set up a local environment
-python3 -m venv my-venv (Note: Virtual environment name must end with 'venv')
+```python3 -m venv my-venv
 source my-venv/bin/activate
 ./scripts/setup.sh
+```
+(Note: Virtual environment name must end with 'venv')
 
 # How to maintain repo branch
 The workflow is: branch-name -> develop -> main
