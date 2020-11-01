@@ -6,6 +6,16 @@ source my-venv/bin/activate
 ./scripts/setup.sh
 ```
 
+# What to do if your port 8000 is being used
+Find PID using this command:
+```
+sudo lsof -i tcp:8000
+```
+Kill server using this command:
+```
+kill -9 PID
+```
+
 # How to maintain repo branch
 The workflow is: branch-name -> develop -> main
 
